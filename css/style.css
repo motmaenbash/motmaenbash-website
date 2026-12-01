@@ -3,7 +3,7 @@
 
 @font-face {
     font-family: 'Vazir';
-    src: url("../webfonts/Vazirmatn-RD[wght].ttf") format("truetype");
+    src: url("../webfonts/Vazirmatn-RD[wght].woff2") format("woff2");
     font-weight: 100 900;
     font-display: swap;
 }
