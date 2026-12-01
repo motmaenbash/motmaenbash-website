@@ -1,4 +1,5 @@
 extends ../layout/base.pug
+include ../layout/inc_icons.pug
 
 block variables
   - var t = git
@@ -23,11 +24,11 @@ block content
           .card.mt-4
             .card-body
               h3.card-title
-                i.text-gray.me-1(class=repo.icon)
+                +icon(repo.icon + " text-gray me-1")
                 | #{repo.title}
               h5= repo.license
               p.card-text
-                i.fab.fa-github.text-gray.me-1
+                +icon("fab fa-github text-gray me-1")
                 | #{t.githubLabel}
                 |  
                 a(href=repo.href target="_blank")= repo.href

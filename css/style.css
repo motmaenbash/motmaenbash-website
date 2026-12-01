@@ -1,11 +1,33 @@
 @charset "UTF-8";
-@import url('fontawesome.all.min.css');
 
 @font-face {
     font-family: 'Vazir';
     src: url("../webfonts/Vazirmatn-RD[wght].woff2") format("woff2");
     font-weight: 100 900;
     font-display: swap;
+}
+
+/* Inline SVG icons (pug/layout/inc_icons.pug), sized like the Font Awesome glyphs they replace */
+.icon {
+    display: inline-block;
+    height: 1em;
+    overflow: visible;
+    vertical-align: -0.125em;
+}
+
+.fa-beat {
+    animation: fa-beat 1s ease-in-out infinite;
+}
+
+@keyframes fa-beat {
+    0%,
+    90% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.25);
+    }
 }
 
 :root {
@@ -433,7 +455,7 @@ section h2.title-bg::before {
     direction: ltr;
 }
 
-.trust-list i {
+.trust-list .icon {
     color: #adc3d9;
 }
 
@@ -710,6 +732,10 @@ footer ul li a:hover {
     }
 
     .navbar.scrolled {
+        animation: none;
+    }
+
+    .fa-beat {
         animation: none;
     }
 }

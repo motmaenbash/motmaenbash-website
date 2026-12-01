@@ -1,4 +1,5 @@
 extends ../layout/base.pug
+include ../layout/inc_icons.pug
 
 block variables
   - var t = about
@@ -39,7 +40,7 @@ block content
             ul.list-unstyled
               each goal in t.goals
                 li
-                  i.fas.fa-check-double.text-success.me-1
+                  +icon("fas fa-check-double text-success me-1")
                   |  #{goal}
 
         .card.mt-4
@@ -48,7 +49,7 @@ block content
             ul.list-unstyled
               each feature in t.features
                 li
-                  i.fas.fa-check-double.text-success.me-1
+                  +icon("fas fa-check-double text-success me-1")
                   |  #{feature}
 
         .card.mt-4

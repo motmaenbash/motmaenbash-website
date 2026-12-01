@@ -1,4 +1,5 @@
 extends ../layout/base.pug
+include ../layout/inc_icons.pug
 
 block variables
   - var t = donate
@@ -24,14 +25,14 @@ block content
 
         .alert.alert-warning.mt-4.text-center
           | #{t.small} 
-          i.fas.fa-heart
+          +icon("fas fa-heart")
         .card.mt-4
           .card-body
             h3.card-title
-              i.fas.fa-coins.text-gray.me-1
+              +icon("fas fa-coins text-gray me-1")
               | #{t.rialTitle}
             p.card-text.mt-3
-              i.fas.fa-link.text-gray.me-1
+              +icon("fas fa-link text-gray me-1")
               | #{t.coffeeteLabel}
               br
               a(href="https://coffeete.ir/miladnu" target="_blank") https://coffeete.ir/miladnu
@@ -40,17 +41,17 @@ block content
         .card.mt-4
           .card-body
             h3.card-title
-              i.fas.fa-money-check-dollar.text-gray.me-1
+              +icon("fas fa-money-check-dollar text-gray me-1")
               | #{t.dollarTitle}
             p.card-text.mt-3
-              i.fas.fa-link.text-gray.me-1
+              +icon("fas fa-link text-gray me-1")
               | #{t.coffeeLabel}
               br
               a(href="https://buymeacoffee.com/miladnu" target="_blank") https://buymeacoffee.com/miladnu
 
             hr
             p.card-text.mt-3
-              i.fas.fa-link.text-gray.me-1
+              +icon("fas fa-link text-gray me-1")
               | #{t.paypalLabel}
               br
               a(href="https://paypal.me/miladnu" target="_blank") https://paypal.me/miladnu
@@ -58,14 +59,14 @@ block content
         .card.mt-4
           .card-body
             h3.card-title
-              i.fas.fa-sack-dollar.text-gray.me-1
+              +icon("fas fa-sack-dollar text-gray me-1")
               | #{t.cryptoTitle}
             h6.mb-3= t.cryptoLead
 
             .d-flex.align-items-center.mb-4.gap-3.flex-wrap
               img(src="/images/qr/usdt.jpg" alt="Tether QR" width="100")
               div
-                i.fas.fa-wallet.text-gray.me-1
+                +icon("fas fa-wallet text-gray me-1")
                 | #{t.usdt}
                 br
                 code(style="word-break: break-all") TCaBC8d9KhhEA9u5yKSqNSyf2DGFzKrBa2
@@ -73,7 +74,7 @@ block content
             .d-flex.align-items-center.mb-4.gap-3.flex-wrap
               img(src="/images/qr/ton.jpg" alt="TON QR" width="100")
               div
-                i.fas.fa-wallet.text-gray.me-1
+                +icon("fas fa-wallet text-gray me-1")
                 | #{t.ton}
                 br
                 code(style="word-break: break-all") UQDebT8tDixx34yeeNJ17aZQgmSpuyVJm6CUQ1gVQqcigHKN
@@ -81,7 +82,7 @@ block content
             .d-flex.align-items-center.mb-4.gap-3.flex-wrap
               img(src="/images/qr/doge.jpg" alt="Doge QR" width="100")
               div
-                i.fas.fa-wallet.text-gray.me-1
+                +icon("fas fa-wallet text-gray me-1")
                 | #{t.doge}
                 br
                 code(style="word-break: break-all") DEtm2jgDXJxztfbU2TcMgZbV2Wz3DhDzKr
@@ -89,7 +90,7 @@ block content
             .d-flex.align-items-center.mb-4.gap-3.flex-wrap
               img(src="/images/qr/btc.jpg" alt="Bitcoin QR" width="100")
               div
-                i.fab.fa-bitcoin.text-gray.me-1
+                +icon("fab fa-bitcoin text-gray me-1")
                 | #{t.btc}
                 br
                 code(style="word-break: break-all") bc1qaduh2ydcezca5hl8tv82x8ygylmqsrxct7wxzs
@@ -97,7 +98,7 @@ block content
             .d-flex.align-items-center.mb-4.gap-3.flex-wrap
               img(src="/images/qr/eth.jpg" alt="Ethereum QR" width="100")
               div
-                i.fab.fa-ethereum.text-gray.me-1
+                +icon("fab fa-ethereum text-gray me-1")
                 | #{t.eth}
                 br
                 code(style="word-break: break-all") 0x04D283bcd8A1299f0f4bff35236090aaa1605Fd3
@@ -105,14 +106,14 @@ block content
         .card.mt-4
           .card-body
             h3.card-title
-              i.fab.fa-telegram.text-gray.me-1
+              +icon("fab fa-telegram text-gray me-1")
               | #{t.starsTitle}
             h6= t.starsLead
             p.card-text
-              i.fas.fa-link.text-gray.me-1
+              +icon("fas fa-link text-gray me-1")
               | #{t.telegramLabel}
               a(href="https://t.me/miladnourichannel" target="_blank") @MiladNouriChannel
 
         .alert.alert-warning.mt-4.text-center
           | #{t.thanks} 
-          i.fas.fa-heart
+          +icon("fas fa-heart")

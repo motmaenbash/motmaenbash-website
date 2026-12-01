@@ -44,11 +44,11 @@ mixin faq-blocks(parts)
           each item in part.items
             li
               if part.icon
-                i(class=part.icon)
+                +icon(part.icon)
               if item.before
                 |  #{item.before}
                 span.text-success
-                  i(class=item.icon)
+                  +icon(item.icon)
                 | #{item.after}
               else if item.text
                 |  #{item.text}
@@ -59,7 +59,7 @@ mixin faq-blocks(parts)
       when "alert"
         .alert(class=part.class)
           if part.icon
-            i(class=part.icon)
+            +icon(part.icon)
             | 
           if part.strong
             strong #{part.strong}
@@ -69,7 +69,7 @@ mixin faq-blocks(parts)
         each button in part.items
           a.btn.btn-sm.btn-outline-primary.mt-2(href=button.href class=button.class target=button.blank ? "_blank" : false)
             if button.icon
-              i(class=button.icon)
+              +icon(button.icon)
             |  #{button.label}
       when "split"
         .row(class=part.rowClass)
@@ -97,7 +97,7 @@ mixin faq-blocks(parts)
             .card-body
               h6
                 if card.icon
-                  i(class=card.icon)
+                  +icon(card.icon)
                   | 
                 | #{card.title}
               ul.list-check
