@@ -85,15 +85,15 @@
   "fdroidLabel": "F-Droid (coming soon)",
   "screenshots": [
     {
-      "src": "/images/screenshot1.jpg",
+      "src": "/images/screenshot1.webp",
       "alt": "MotmaenBash app screenshot"
     },
     {
-      "src": "/images/screenshot2.jpg",
+      "src": "/images/screenshot2.webp",
       "alt": "MotmaenBash app screenshot"
     },
     {
-      "src": "/images/screenshot3.jpg",
+      "src": "/images/screenshot3.webp",
       "alt": "MotmaenBash app screenshot"
     }
   ],
