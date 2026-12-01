@@ -55,6 +55,11 @@ a {
     text-decoration: none;
 }
 
+/* Images with width and height attributes keep their aspect ratio when CSS sets only the width */
+img {
+    height: auto;
+}
+
 ::selection {
     background: var(--bs-blue);
     color: white;

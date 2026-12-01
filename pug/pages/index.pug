@@ -28,7 +28,7 @@ html(lang=lang dir=dir)
       canvas(id="hero-bg")
       .hero-overlay
       .hero-content
-        img.logo.mb-2(src="/images/shield-tr.webp" alt=t.hero.logoAlt)
+        img.logo.mb-2(src="/images/shield-tr.webp" alt=t.hero.logoAlt width="384" height="384" fetchpriority="high")
         h1(title=t.hero.titleAttr)= t.hero.title
         h2= t.hero.subtitle
 
@@ -75,7 +75,7 @@ html(lang=lang dir=dir)
         .col-md-6.mb-2
           .mb-4.fw-light.mt-3
             .d-flex.align-items-start
-              img.app-icon.rounded-3.mb-2.me-3(src="/images/shield-bg-192.webp" alt="Android App")
+              img.app-icon.rounded-3.mb-2.me-3(src="/images/shield-bg-192.webp" alt="Android App" width="192" height="192" loading="lazy")
               div
                 p
                   | #{t.androidLeadBefore}
@@ -90,29 +90,29 @@ html(lang=lang dir=dir)
             .col-md-6
               a.btn.btn-blue.btn-platform.w-100(href="https://play.google.com/store/apps/details?id=nu.milad.motmaenbash" target="_blank" title=t.playTitle)
                 .btn-platform-icon
-                  img(src="/images/platforms/google-play.webp")
+                  img(src="/images/platforms/google-play.webp" width="116" height="128" loading="lazy")
                 .btn-platform-text= t.playLabel
             .col-md-6
               a.btn.btn-blue.btn-platform.w-100(href="https://cafebazaar.ir/app/nu.milad.motmaenbash" target="_blank" title=t.bazaarTitle)
                 .btn-platform-icon
-                  img(src="/images/platforms/bazzar.webp")
+                  img(src="/images/platforms/bazzar.webp" width="118" height="128" loading="lazy")
                 .btn-platform-text= t.bazaarLabel
             .col-md-6
               a.btn.btn-blue.btn-platform.w-100(href="https://myket.ir/app/nu.milad.motmaenbash?utm_source=search-ads-gift&utm_medium=cpc" target="_blank" title=t.myketTitle)
                 .btn-platform-icon
-                  img(src="/images/platforms/myket.webp")
+                  img(src="/images/platforms/myket.webp" width="128" height="128" loading="lazy")
                 .btn-platform-text= t.myketLabel
             .col-md-6
               a.btn.btn-platform.btn-platform-disabled.w-100(href="#" title=t.fdroidTitle)
                 .btn-platform-icon
-                  img(src="/images/platforms/f-droid.webp")
+                  img(src="/images/platforms/f-droid.webp" width="1200" height="1200" loading="lazy")
                 .btn-platform-text= t.fdroidLabel
 
         .col-12.col-md-6
           .row
             each shot in t.screenshots
               .col
-                img.screenshot(src=shot.src alt=shot.alt)
+                img.screenshot(src=shot.src alt=shot.alt width=shot.width height=shot.height loading="lazy")
 
         .col-12
           .alert.alert-warning.mt-5.fs-6
@@ -136,7 +136,7 @@ html(lang=lang dir=dir)
                 each badge in browser.badges
                   span.badge.me-1(class=badge.class)= badge.label
               .card-body.text-center
-                img.w-25.mb-4(src=browser.image alt=browser.alt)
+                img.w-25.mb-4(src=browser.image alt=browser.alt width=browser.width height=browser.height loading="lazy")
                 h5= browser.name
                 p.text-muted.fs-6= browser.text
                 a.btn.btn-blue.mt-2(href=browser.href target="_blank")
@@ -203,22 +203,22 @@ html(lang=lang dir=dir)
         //- این بخش برای نمایش لوگوی رسانه‌های منتشرکننده افزونه مطمئن باش استفاده می‌شود
         .col-6.col-md-2
           a(href="https://nooshdaroo.ir/security-tools/motmaen-bash/" target="_blank")
-            img.logo-width-120(src="/images/press/nooshdaroo-logo.jpg" alt=t.press[0])
+            img.logo-width-120(src="/images/press/nooshdaroo-logo.jpg" alt=t.press[0] width="300" height="169" loading="lazy")
         .col-6.col-md-2
           a(href="https://digiato.com/iran-technology-news/unveiling-android-app-motmaenbash" target="_blank")
-            img(src="/images/press/digiato-logo.svg" alt=t.press[1])
+            img(src="/images/press/digiato-logo.svg" alt=t.press[1] width="142" height="60" loading="lazy")
         .col-6.col-md-2
           a(href="https://www.zoomit.ir/software-application/443587-motmaen-bash-milad-nouri-app-released-android/" target="_blank")
-            img(src="/images/press/zoomit-logo.svg" alt=t.press[2])
+            img(src="/images/press/zoomit-logo.svg" alt=t.press[2] loading="lazy")
         .col-6.col-md-2
           a(href="https://ana.ir/fa/news/984599/" target="_blank")
-            img.logo-width-150(src="/images/press/ana-logo.svg" alt=t.press[3])
+            img.logo-width-150(src="/images/press/ana-logo.svg" alt=t.press[3] width="189" height="53" loading="lazy")
         .col-6.col-md-2
           a(href="https://ictna.ir/id/196908/" target="_blank")
-            img.logo-width-150(src="/images/press/ictna-logo.png" alt=t.press[4])
+            img.logo-width-150(src="/images/press/ictna-logo.png" alt=t.press[4] width="189" height="90" loading="lazy")
         .col-6.col-md-2
           a(href="https://didgahnews.ir/%d9%86%d8%b1%d9%85%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c-%d9%85%d8%b7%d9%85%d8%a6%d9%86-%d8%a8%d8%a7%d8%b4-%d9%85%d8%b9%d8%b1%d9%81%db%8c-%d8%b4%d8%af/" target="_blank")
-            img.logo-width-180(src="/images/press/didgahnews-logo.webp" alt=t.press[5])
+            img.logo-width-180(src="/images/press/didgahnews-logo.webp" alt=t.press[5] width="360" height="87" loading="lazy")
       p.text-center.mt-4.mb-0
         a.btn.btn-outline-primary(href=nav.prefix + "/press.html")= t.pressMore
       br

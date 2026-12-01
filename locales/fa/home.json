@@ -86,14 +86,20 @@
   "screenshots": [
     {
       "src": "/images/screenshot1.webp",
+      "width": 400,
+      "height": 730,
       "alt": "تصویر برنامه مطمئن باش"
     },
     {
       "src": "/images/screenshot2.webp",
+      "width": 400,
+      "height": 647,
       "alt": "تصویر برنامه مطمئن باش"
     },
     {
       "src": "/images/screenshot3.webp",
+      "width": 400,
+      "height": 692,
       "alt": "تصویر برنامه مطمئن باش"
     }
   ],
@@ -114,6 +120,8 @@
         }
       ],
       "image": "/images/chrome.svg",
+      "width": 48,
+      "height": 48,
       "alt": "افزونه کروم",
       "name": "مرورگر گوگل کروم",
       "text": "امنیت بیشتر در پرداخت‌های اینترنتی",
@@ -132,6 +140,8 @@
         }
       ],
       "image": "/images/firefox.svg",
+      "width": 77,
+      "height": 80,
       "alt": "افزونه فایرفاکس",
       "name": "مرورگر فایرفاکس",
       "text": "امنیت بیشتر در پرداخت‌های اینترنتی",
@@ -150,6 +160,8 @@
         }
       ],
       "image": "/images/yandex.svg",
+      "width": 48,
+      "height": 48,
       "alt": "افزونه یاندکس",
       "name": "مرورگر یاندکس",
       "text": "امکان نصب افزونه‌های کروم بر روی مرورگر یاندکس",

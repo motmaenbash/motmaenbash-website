@@ -14,7 +14,7 @@ block variables
 mixin socialCard(item)
   a.press-social-card(href=item.href target="_blank" rel="noopener" class=item.wide ? "is-wide" : false)
     if item.cover
-      img(src=item.cover alt="")
+      img(src=item.cover alt="" loading="lazy")
     span.press-social-card-caption
       span.press-social-card-name= item.outlet
       span.press-social-card-title= item.title
@@ -27,22 +27,22 @@ block content
     .row.media-logos.justify-content-center.align-content-center.text-center.g-4.mb-4
       .col-6.col-md-2
         a(href="https://nooshdaroo.ir/security-tools/motmaen-bash/" target="_blank" rel="noopener")
-          img.logo-width-120(src="/images/press/nooshdaroo-logo.jpg" alt="Nooshdaroo")
+          img.logo-width-120(src="/images/press/nooshdaroo-logo.jpg" alt="Nooshdaroo" width="300" height="169")
       .col-6.col-md-2
         a(href="https://digiato.com/iran-technology-news/unveiling-android-app-motmaenbash" target="_blank" rel="noopener")
-          img(src="/images/press/digiato-logo.svg" alt="Digiato")
+          img(src="/images/press/digiato-logo.svg" alt="Digiato" width="142" height="60")
       .col-6.col-md-2
         a(href="https://www.zoomit.ir/software-application/443587-motmaen-bash-milad-nouri-app-released-android/" target="_blank" rel="noopener")
           img(src="/images/press/zoomit-logo.svg" alt="Zoomit")
       .col-6.col-md-2
         a(href="https://ana.ir/fa/news/984599/" target="_blank" rel="noopener")
-          img.logo-width-150(src="/images/press/ana-logo.svg" alt="ANA")
+          img.logo-width-150(src="/images/press/ana-logo.svg" alt="ANA" width="189" height="53")
       .col-6.col-md-2
         a(href="https://ictna.ir/id/196908/" target="_blank" rel="noopener")
-          img.logo-width-150(src="/images/press/ictna-logo.png" alt="ICTNA")
+          img.logo-width-150(src="/images/press/ictna-logo.png" alt="ICTNA" width="189" height="90")
       .col-6.col-md-2
         a(href="https://didgahnews.ir/%d9%86%d8%b1%d9%85%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c-%d9%85%d8%b7%d9%85%d8%a6%d9%86-%d8%a8%d8%a7%d8%b4-%d9%85%d8%b9%d8%b1%d9%81%db%8c-%d8%b4%d8%af/" target="_blank" rel="noopener")
-          img.logo-width-180(src="/images/press/didgahnews-logo.webp" alt="Didgah News")
+          img.logo-width-180(src="/images/press/didgahnews-logo.webp" alt="Didgah News" width="360" height="87")
 
     ul.list-unstyled
       each item in t.items
