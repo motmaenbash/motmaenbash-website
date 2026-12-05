@@ -1,33 +1,34 @@
-$(function () {
-  $('a[href^="#"]').on("click", function (event) {
-    const id = $(this).attr("href");
-    if (!id || id === "#") return;
+(() => {
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const id = link.getAttribute("href");
+      if (!id || id === "#") return;
 
-    const $target = $(id);
-    if (!$target.length) return;
+      let target = null;
+      try {
+        target = document.querySelector(id);
+      } catch (error) {
+        return;
+      }
+      if (!target) return;
 
-    event.preventDefault();
-    $target[0].scrollIntoView({ behavior: "smooth" });
+      event.preventDefault();
+      target.scrollIntoView({ behavior: "smooth" });
+    });
   });
 
-  const $navbar = $(".navbar");
+  const navbars = document.querySelectorAll(".navbar");
 
-  $(window).on("scroll", function () {
-    if (!$navbar.length) return;
+  window.addEventListener("scroll", () => {
+    if (!navbars.length) return;
 
-    const scrollPosition = $(window).scrollTop();
-
-    if (scrollPosition > 50) {
-      $navbar.addClass("scrolled");
-    } else {
-      $navbar.removeClass("scrolled");
-    }
+    const scrolled = window.scrollY > 50;
+    navbars.forEach((navbar) => navbar.classList.toggle("scrolled", scrolled));
   });
 
   // Background Canvas
-  const $canvas = $("#hero-bg");
-  if ($canvas.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const canvas = $canvas[0];
+  const canvas = document.getElementById("hero-bg");
+  if (canvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const ctx = canvas.getContext("2d");
 
     // Characters used in the effect
@@ -39,8 +40,9 @@ $(function () {
 
     // Set canvas size to match the hero dimensions
     const resize = () => {
-      canvas.width = $canvas.width();
-      canvas.height = $canvas.height();
+      const rect = canvas.getBoundingClientRect();
+      canvas.width = rect.width;
+      canvas.height = rect.height;
       drops = Array(Math.floor(canvas.width / fontSize)).fill(1);
     };
 
@@ -64,7 +66,7 @@ $(function () {
       ctx.font = `${fontSize}px Vazir`;
 
       // Loop through each column and draw the characters
-      $.each(drops, function (index, yPos) {
+      drops.forEach((yPos, index) => {
         const text = characters[Math.floor(Math.random() * characters.length)];
         const xPos = index * fontSize;
         ctx.fillText(text, xPos, yPos * fontSize);
@@ -77,15 +79,15 @@ $(function () {
     }
 
     resize();
-    $(window).on("resize", resize);
+    window.addEventListener("resize", resize);
 
     // Run the function at a set interval to create the animation
     frame = requestAnimationFrame(drawMatrixRain);
 
-    $(document).on("visibilitychange", function () {
+    document.addEventListener("visibilitychange", () => {
       if (!document.hidden && !frame) {
         frame = requestAnimationFrame(drawMatrixRain);
       }
     });
   }
-});
+})();

@@ -85,15 +85,21 @@
   "fdroidLabel": "F-Droid (coming soon)",
   "screenshots": [
     {
-      "src": "/images/screenshot1.jpg",
+      "src": "/images/screenshot1.webp",
+      "width": 400,
+      "height": 730,
       "alt": "MotmaenBash app screenshot"
     },
     {
-      "src": "/images/screenshot2.jpg",
+      "src": "/images/screenshot2.webp",
+      "width": 400,
+      "height": 647,
       "alt": "MotmaenBash app screenshot"
     },
     {
-      "src": "/images/screenshot3.jpg",
+      "src": "/images/screenshot3.webp",
+      "width": 400,
+      "height": 692,
       "alt": "MotmaenBash app screenshot"
     }
   ],
@@ -114,6 +120,8 @@
         }
       ],
       "image": "/images/chrome.svg",
+      "width": 48,
+      "height": 48,
       "alt": "Chrome extension",
       "name": "Google Chrome",
       "text": "Safer online payments",
@@ -132,6 +140,8 @@
         }
       ],
       "image": "/images/firefox.svg",
+      "width": 77,
+      "height": 80,
       "alt": "Firefox extension",
       "name": "Firefox",
       "text": "Safer online payments",
@@ -150,6 +160,8 @@
         }
       ],
       "image": "/images/yandex.svg",
+      "width": 48,
+      "height": 48,
       "alt": "Yandex extension",
       "name": "Yandex Browser",
       "text": "Yandex Browser can install the Chrome extension",

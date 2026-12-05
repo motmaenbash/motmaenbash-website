@@ -30,7 +30,7 @@
     <meta name="twitter:image" content="https://motmaenbash.ir/images/shield-bg.png">
     <meta name="twitter:image:alt" content="مطمئن باش">
     <!-- Other required meta tags-->
-    <link rel="icon" type="image/png" href="https://motmaenbash.ir/images/shield-bg.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon.png">
     <link rel="canonical" href="https://motmaenbash.ir/ckb/about.html">
     <link rel="alternate" hreflang="fa" href="https://motmaenbash.ir/about.html">
     <meta property="og:locale:alternate" content="fa_IR">
@@ -39,7 +39,9 @@
     <meta property="og:locale:alternate" content="en_US">
     <link rel="alternate" hreflang="x-default" href="https://motmaenbash.ir/about.html">
     <link rel="stylesheet" href="/css/bootstrap.rtl.min.css?v=v5.3.3">
-    <link rel="stylesheet" href="/css/style.css?v=1.0.11">
+    <link rel="stylesheet" href="/css/style.css?v=1.0.20">
+    <link rel="preload" href="/webfonts/Vazirmatn-RD[wght].woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Icons: Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com - License: https://fontawesome.com/license/free (CC BY 4.0)-->
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -91,9 +93,9 @@
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="/ckb/donate.html"><i class="fas fa-heart fa-beat"></i> پاڵپشتی دارایی</a></li>
-            <li class="nav-item"><a class="nav-link" href="/ckb/faqs.html" title="پرسیارە باوەکان"><i class="fas fa-circle-question"></i> پرسیارە باوەکان</a></li>
-            <li class="nav-item dropdown" id="downloadMenu"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-download"></i> داگرتن</a>
+            <li class="nav-item"><a class="nav-link" href="/ckb/donate.html"><svg class="icon fa-beat" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/></svg> پاڵپشتی دارایی</a></li>
+            <li class="nav-item"><a class="nav-link" href="/ckb/faqs.html" title="پرسیارە باوەکان"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM169.8 165.3c7.9-22.3 29.1-37.3 52.8-37.3l58.3 0c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24l0-13.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1l-58.3 0c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM224 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z"/></svg> پرسیارە باوەکان</a></li>
+            <li class="nav-item dropdown" id="downloadMenu"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 242.7-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7 288 32zM64 352c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-101.5 0-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352 64 352zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> داگرتن</a>
               <ul class="dropdown-menu">
                 
                 <!-- Android App -->
@@ -115,8 +117,8 @@
                 <li><a class="dropdown-item" href="https://chrome.google.com/webstore/detail/motmaenbash-مطمئن-باش/efhpmpdbeaganelnekhbffjphahncbgn" target="_blank">یاندێکس</a></li>
               </ul>
             </li>
-            <li class="nav-item"><a class="nav-link" href="/ckb/git.html" title="کۆگاکانی سەرچاوە"><i class="fab fa-github"></i> گیتهاب</a></li>
-            <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" title="زمان"><i class="fas fa-language"></i> کوردی</a>
+            <li class="nav-item"><a class="nav-link" href="/ckb/git.html" title="کۆگاکانی سەرچاوە"><svg class="icon" viewBox="0 0 496 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg> گیتهاب</a></li>
+            <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" title="زمان"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z"/></svg> کوردی</a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/about.html" lang="fa">فارسی</a></li>
                 <li><a class="dropdown-item active" href="/ckb/about.html" lang="ckb" aria-current="page">کوردی</a></li>
@@ -146,10 +148,14 @@
             <div class="card-body">
               <h2 class="card-title">ئامانجەکان</h2>
               <ul class="list-unstyled">
-                <li><i class="fas fa-check-double text-success me-1"></i> یارمەتیدانی خەڵک بۆ ناسینەوەی فێڵی ئۆنلاین، فیشینگ، و ڕێگەکانی خۆپاراستن</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> پێشکەشکردنی ئامرازی سادە</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> کەمکردنەوەی مەترسی فیشینگ و فێڵی ئۆنلاین</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> نوێکردنەوەی پڕۆژەکە کاتێک فێڵی نوێ دەردەکەوێت</li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> یارمەتیدانی خەڵک بۆ ناسینەوەی فێڵی ئۆنلاین، فیشینگ، و ڕێگەکانی خۆپاراستن
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> پێشکەشکردنی ئامرازی سادە
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> کەمکردنەوەی مەترسی فیشینگ و فێڵی ئۆنلاین
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> نوێکردنەوەی پڕۆژەکە کاتێک فێڵی نوێ دەردەکەوێت
+                </li>
               </ul>
             </div>
           </div>
@@ -157,10 +163,14 @@
             <div class="card-body">
               <h2 class="card-title">مطمئن باش چی دەکات</h2>
               <ul class="list-unstyled">
-                <li><i class="fas fa-check-double text-success me-1"></i> زیادکراوێکی وێبگەڕ کە دەروازەکانی پارەدانی ئۆنلاین دەپشکنێت</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> ئەپێکی ئەندرۆید کە پەیامی کورت، بەستەر، و ئەپی گوماناوی دەپشکنێت</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> بنکەدراوەیەک کە لەگەڵ دەرکەوتنی فێڵی نوێ نوێ دەکرێتەوە</li>
-                <li><i class="fas fa-check-double text-success me-1"></i> ڕێگەیەک بۆ ئەوەی خەڵک حاڵەتی گوماناوی ڕاپۆرت بکەن</li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> زیادکراوێکی وێبگەڕ کە دەروازەکانی پارەدانی ئۆنلاین دەپشکنێت
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> ئەپێکی ئەندرۆید کە پەیامی کورت، بەستەر، و ئەپی گوماناوی دەپشکنێت
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> بنکەدراوەیەک کە لەگەڵ دەرکەوتنی فێڵی نوێ نوێ دەکرێتەوە
+                </li>
+                <li><svg class="icon text-success me-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M342.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 178.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l80 80c12.5 12.5 32.8 12.5 45.3 0l160-160zm96 128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 402.7 54.6 297.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l256-256z"/></svg> ڕێگەیەک بۆ ئەوەی خەڵک حاڵەتی گوماناوی ڕاپۆرت بکەن
+                </li>
               </ul>
             </div>
           </div>
@@ -206,21 +216,22 @@
             </ul>
           </div>
           <div class="col-md-4 fs-6">
-            <p class="text-center mb-3 lh-lg fs-6">مطمئن باش سەرچاوەکراوەیە. ئەپی ئەندرۆید، زیادکراوی کرۆم و فایەرفۆکس، و ئەم وێبسایتە لێرەن:</p><a class="btn btn-outline-light btn-sm" href="/ckb/git.html"><i class="fab fa-github me-1"></i> کۆگاکانی پڕۆژە</a>
+            <p class="text-center mb-3 lh-lg fs-6">مطمئن باش سەرچاوەکراوەیە. ئەپی ئەندرۆید، زیادکراوی کرۆم و فایەرفۆکس، و ئەم وێبسایتە لێرەن:</p><a class="btn btn-outline-light btn-sm" href="/ckb/git.html"><svg class="icon me-1" viewBox="0 0 496 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg> کۆگاکانی پڕۆژە</a>
           </div>
         </div>
         <hr class="my-3">
         <ul class="list-unstyled d-flex justify-content-center flex-wrap gap-3 mb-2">
-          <li class="text-white"><i class="fas fa-language me-1"></i>زمان</li>
+          <li class="text-white"><svg class="icon me-1" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z"/></svg>زمان
+          </li>
           <li><a href="/about.html" lang="fa">فارسی</a></li>
           <li><a class="fw-bold text-white" href="/ckb/about.html" lang="ckb" aria-current="page">کوردی</a></li>
           <li><a href="/en/about.html" lang="en">English</a></li>
         </ul>
-        <p class="text-center mb-0 fs-6 footer-copyright">دروستکراوە لەلایەن <a href="https://milad.nu" target="_blank">میلاد نووری</a> <i class="fas fa-heart fa-beat text-danger mx-1"></i> بۆ خەڵکی ئێران</p>
+        <p class="text-center mb-0 fs-6 footer-copyright">دروستکراوە لەلایەن <a href="https://milad.nu" target="_blank">میلاد نووری</a> <svg class="icon fa-beat text-danger mx-1" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/></svg> بۆ خەڵکی ئێران
+        </p>
       </div>
     </footer>
-    <script src="/js/jquery-4.0.0.min.js"></script>
-    <script src="/js/bootstrap.bundle.min.js?v=5.3.3"></script>
-    <script src="/js/main.js?v=1.0.3"></script>
+    <script src="/js/bootstrap.bundle.min.js?v=5.3.3" defer></script>
+    <script src="/js/main.js?v=1.0.4" defer></script>
   </body>
 </html>

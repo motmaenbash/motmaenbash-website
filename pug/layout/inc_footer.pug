@@ -1,4 +1,5 @@
 include inc_lang
+include inc_icons
 
 footer.bg-dark.text-white.py-3
   .container
@@ -28,13 +29,13 @@ footer.bg-dark.text-white.py-3
         p.text-center.mb-3.lh-lg.fs-6= nav.oss
 
         a.btn.btn-outline-light.btn-sm(href=nav.prefix + "/git.html")
-            i.fab.fa-github.me-1
+            +icon("fab fa-github me-1")
             |  #{nav.repos}
 
     hr.my-3
     ul.list-unstyled.d-flex.justify-content-center.flex-wrap.gap-3.mb-2
       li.text-white
-        i.fas.fa-language.me-1
+        +icon("fas fa-language me-1")
         | #{nav.language}
       each language in siteLanguages
         if pagesByLang[language.code].indexOf(pageId) !== -1
@@ -49,5 +50,5 @@ footer.bg-dark.text-white.py-3
       | #{nav.devBefore}
       a(href="https://milad.nu" target="_blank")= nav.devName
       |  
-      i.fas.fa-heart.fa-beat.text-danger.mx-1
+      +icon("fas fa-heart fa-beat text-danger mx-1")
       |  #{nav.devAfter}

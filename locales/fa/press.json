@@ -48,7 +48,7 @@
       "date": "۲۲ آبان ۱۴۰۴",
       "title": "نرم‌افزار ایرانی «مطمئن باش» معرفی شد؛ افزایش امنیت گوشی و مبارزه با فیشینگ",
       "href": "https://didgahnews.ir/%d9%86%d8%b1%d9%85%d8%a7%d9%81%d8%b2%d8%a7%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c-%d9%85%d8%b7%d9%85%d8%a6%d9%86-%d8%a8%d8%a7%d8%b4-%d9%85%d8%b9%d8%b1%d9%81%db%8c-%d8%b4%d8%af/",
-      "logo": "/images/press/didgahnews-logo.png"
+      "logo": "/images/press/didgahnews-logo.webp"
     },
     {
       "outlet": "زومیت",
@@ -78,37 +78,37 @@
       "outlet": "اینستاگرام ⁦@milad_nouri و @miladnu⁩",
       "title": "ریلز",
       "href": "https://www.instagram.com/reels/DL1uBdssHea/",
-      "cover": "/images/press/social/ig-milad.jpg"
+      "cover": "/images/press/social/ig-milad.webp"
     },
     {
       "outlet": "اینستاگرام ‎@ahooraniazi",
       "title": "ریلز",
       "href": "https://www.instagram.com/reel/DMDVdvsMtPC",
-      "cover": "/images/press/social/ig-ahoora.jpg"
+      "cover": "/images/press/social/ig-ahoora.webp"
     },
     {
       "outlet": "اینستاگرام ‎@thezoomit",
       "title": "ریلز",
       "href": "https://www.instagram.com/reels/DL-dcr1scNr/",
-      "cover": "/images/press/social/ig-zoomit.jpg"
+      "cover": "/images/press/social/ig-zoomit.webp"
     },
     {
       "outlet": "اینستاگرام ‎@arianabrouni",
       "title": "ریلز",
       "href": "https://www.instagram.com/reels/DL-TZcuI-cP/",
-      "cover": "/images/press/social/ig-ariana.jpg"
+      "cover": "/images/press/social/ig-ariana.webp"
     },
     {
       "outlet": "اینستاگرام ‎@digiato.insider",
       "title": "پست",
       "href": "https://www.instagram.com/p/DL4eDOwNUPM/",
-      "cover": "/images/press/social/ig-digiato.jpg"
+      "cover": "/images/press/social/ig-digiato.webp"
     },
     {
       "outlet": "یوتیوب ‎ahoora niazi",
       "title": "نقد و بررسی اپلیکیشن مطمئن باش با میلاد نوری",
       "href": "https://www.youtube.com/watch?v=xCiRx22fPQ8",
-      "cover": "/images/press/social/youtube-xCiRx22fPQ8.jpg",
+      "cover": "/images/press/social/youtube-xCiRx22fPQ8.webp",
       "wide": true
     }
   ]

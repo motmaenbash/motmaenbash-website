@@ -1,4 +1,5 @@
 include inc_lang
+include inc_icons
 
 nav.navbar.navbar-expand-lg
   .container
@@ -16,14 +17,14 @@ nav.navbar.navbar-expand-lg
       ul.navbar-nav.ms-auto
         li.nav-item
           a.nav-link(href=nav.prefix + "/donate.html")
-            i.fas.fa-heart.fa-beat
+            +icon("fas fa-heart fa-beat")
             |  #{nav.donate}
         li.nav-item
           a.nav-link(
             href=nav.prefix + "/faqs.html"
             title=nav.faqsTitle
           )
-            i.fas.fa-circle-question
+            +icon("fas fa-circle-question")
             |  #{nav.faqs}
         li.nav-item.dropdown#downloadMenu
           a.nav-link.dropdown-toggle(
@@ -31,7 +32,7 @@ nav.navbar.navbar-expand-lg
             role="button"
             data-bs-toggle="dropdown"
           )
-            i.fas.fa-download
+            +icon("fas fa-download")
             |  #{nav.download}
           ul.dropdown-menu
             |
@@ -83,7 +84,7 @@ nav.navbar.navbar-expand-lg
             href=nav.prefix + "/git.html"
             title=nav.githubTitle
           )
-            i.fab.fa-github
+            +icon("fab fa-github")
             |  #{nav.github}
         li.nav-item.dropdown
           a.nav-link.dropdown-toggle(
@@ -92,7 +93,7 @@ nav.navbar.navbar-expand-lg
             data-bs-toggle="dropdown"
             title=nav.language
           )
-            i.fas.fa-language
+            +icon("fas fa-language")
             |  #{currentLanguageLabel || nav.language}
           ul.dropdown-menu
             each language in siteLanguages
